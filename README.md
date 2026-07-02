@@ -1,4 +1,3 @@
-<img src="assets/banner.png" alt="Autorea Security Lab" width="100%"/>
 
 # ASI03 — Agent Identity & Privilege Abuse
 
